@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Starbucks provides partner APIs for ordering, loyalty program integration, store locations, and menu data through their developer portal. These APIs enable authorized partners to integrate Starbucks ordering, rewards, and store discovery into their applications.
+Starbucks is a global coffeehouse chain that offers a suite of partner APIs enabling authorized developers to integrate Starbucks ordering, loyalty rewards, store location search, and menu data into their applications. Through the Starbucks developer portal, partners can embed the Starbucks experience, allowing customers to place orders, earn and redeem rewards, locate nearby stores, and view up‑to‑date menu offerings, thereby extending the Starbucks brand across third‑party platforms and services.
 
 **Areas:** Coffee · Food Service · Loyalty · Ordering · Retail · Fortune 500 · Restaurant · Food and Beverage
 
@@ -84,25 +84,26 @@ Everything profiled for Starbucks is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/starbucks/](https://apis.io/graphqls/starbucks/starbucks-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Starbucks Agentic Access](https://apis.io/agentic-access/starbucks/starbucks-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [ApiStatus](https://apis.io/schemas/starbucks/starbucks-api-status/)
+- [CreateOrderRequest](https://apis.io/schemas/starbucks/starbucks-create-order-request/)
 - [Starbucks Loyalty Account](https://apis.io/schemas/starbucks/starbucks-loyalty-account/)
+- [LoyaltyTransaction](https://apis.io/schemas/starbucks/starbucks-loyalty-transaction/)
+- [MenuCategory](https://apis.io/schemas/starbucks/starbucks-menu-category/)
 - [Menu Item](https://apis.io/schemas/starbucks/starbucks-menu-item/)
+- [MenuItemDetail](https://apis.io/schemas/starbucks/starbucks-menu-item-detail/)
+- [Order](https://apis.io/schemas/starbucks/starbucks-order/)
 - [Starbucks Store](https://apis.io/schemas/starbucks/starbucks-store/)
+- [StoreDetail](https://apis.io/schemas/starbucks/starbucks-store-detail/)
 
 #### JSON Structure (2)
 
@@ -181,24 +182,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.starbucks.com/)
 - [Documentation](https://portal.starbucks.com/)
+- [Support](https://help.starbucks.com/)
 - [Terms of service](https://www.starbucks.com/about-us/company-information/online-policies/terms-of-use)
 - [Privacy policy](https://www.starbucks.com/responsibility/privacy-policy)
 - [GitHub](https://github.com/starbucks)
 
 ## API Evangelist rating
 
-**Kin Score 31.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 42.9 |
-| Contract quality | 53.8 |
+| Contract quality | 60.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 26.3 |
+| Access clarity | 31.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 20.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,8 +223,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/starbucks/](https://apis.io/providers/starbucks/).
 
